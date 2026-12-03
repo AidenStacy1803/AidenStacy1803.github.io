@@ -1,0 +1,8 @@
+# Thư mục Hugo tự sinh khi build, không cần đưa lên Git
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# File rác của hệ điều hành
+.DS_Store
+Thumbs.db
